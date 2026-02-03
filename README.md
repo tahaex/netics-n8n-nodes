@@ -1,13 +1,14 @@
-# 🧩 Custom n8n Nodes
-> **Specialized Workflow Utilities for High-Performance Automation.**
+# 🧩 Custom n8n Code Snippets
+> **TypeScript Functions for the n8n 'Code Node'**
 
 ## Overview
-This repository contains the **custom n8n nodes** we developed internally at Netics to solve specific edge cases in **AI Agent orchestration** and **Sovereign Infrastructure management**.
+This repository contains **tested TypeScript logic** that you can directly copy-paste into the n8n [Code Node](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.code/).
 
-We are open-sourcing them to give back to the n8n community. 🤝
+We use these snippets at Netics to handle edge cases like fuzzy dates and broken JSON.
 
-## 📦 precise-date-formatter (v1.2.0)
-A node that handles strict ISO-8601 parsing for LLM function calling.
+## 📦 precise-date-formatter.ts
+*   **Use Case:** LLM Function Calling often returns dates like "next friday".
+*   **Usage:** Copy the content of `snippets/precise-date-formatter.ts` into your Code Node.
 *   **Why?** Standard n8n Date & Time node sometimes struggles with "fuzzy" dates returned by smaller LLMs (7B parameters).
 *   **Fix:** This node uses strict schema validation to ensure downstream APIs never crash.
 
