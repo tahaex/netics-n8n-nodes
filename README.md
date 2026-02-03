@@ -1,8 +1,5 @@
-# 🧩 Netics Agency Custom n8n Nodes
+# 🧩 Custom n8n Nodes
 > **Specialized Workflow Utilities for High-Performance Automation.**
-> *Maintained by [Netics Agency](https://netics.agency)*
-
-![Netics Banner](assets/netics_banner.png)
 
 ## Overview
 This repository contains the **custom n8n nodes** we developed internally at Netics to solve specific edge cases in **AI Agent orchestration** and **Sovereign Infrastructure management**.
